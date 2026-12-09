@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Đào Ngọc Hân
+- Mã học viên: 2A202603779
+- Lớp: H201
+- Sản phẩm AI: Trợ lý AI tích hợp trong thư viện ảnh điện thoại giúp người trẻ (học viên, người đi làm quen dùng ảnh chụp màn hình làm "bộ nhớ tạm") phân loại ảnh có việc cần làm, trích xuất đầu việc cùng hạn chót và nhắc đúng lúc khi chuyển sang bối cảnh khác.
 
 | Nhiệm vụ | File |
 |---|---|

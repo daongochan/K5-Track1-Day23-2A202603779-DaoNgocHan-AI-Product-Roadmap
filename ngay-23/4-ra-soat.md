@@ -8,13 +8,13 @@ Trên lớp điền 3 dòng Ngày 30, 60, 90. Bốn dòng theo sự kiện và m
 
 | Khi nào | Nhìn chỉ số nào, ngưỡng bao nhiêu | Quyết định có thể | Ai quyết |
 |---|---|---|---|
-| Ngày 30 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Ngày 60 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Ngày 90 | <!-- Điền --> | <!-- Điền: đi tiếp / sửa / đổi hướng / dừng --> | <!-- Điền --> |
-| Có mô hình mới, hoặc mô hình đang dùng bị báo ngừng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Giá mô hình thay đổi | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Đối thủ hoặc nền tảng lớn ra tính năng tương tự | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Quy định mới hoặc hạn tuân thủ | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Ngày 30 | Bộ đề chuẩn ≥ 200 ca (2 người chấm khớp ≥ 90%); độ chính xác OCR/VLM đọc ngày giờ và đầu việc tiếng Việt ≥ 95%; độ trễ < 1,5 giây/ảnh; 0 ca lọt mật khẩu/OTP/STK trên ≥ 100 ca nhạy cảm | Mở chạy thử Mức 0 trên ≥ 30 người dùng thật nếu đạt đủ ngưỡng; nếu chưa đạt thì lùi tối đa 15 ngày (hạn cuối khắc phục ngày 45 khớp Việc #3, #6) để sửa prompt/bộ lọc hoặc đổi nhà cung cấp OCR/VLM, chưa bật cho người dùng | Trưởng nhóm sản phẩm và Trưởng nhóm kỹ thuật |
+| Ngày 60 | Tỷ lệ thẻ gợi ý người dùng phải sửa < 15% trên ≥ 500 lượt; 0 lỗi trích xuất ảnh nhạy cảm trên ≥ 500 ca (lỗi thật < 0,6%); tỷ lệ bắt đúng ca lỗi bẫy cài sẵn ≥ 90%; hoàn tất hồ sơ phân loại rủi ro Luật AI Điều 9 | Bật Mức 1 (30% duyệt) nếu qua đủ cổng; nếu chưa qua thì giữ Mức 0, báo sớm lãnh đạo nguy cơ trượt mốc ngày 90 và sửa lại thiết kế thẻ gợi ý (không tự ý lên mức) | Trưởng nhóm sản phẩm và Phụ trách tuân thủ |
+| Ngày 90 | Tỷ lệ mở xem và xử lý lời nhắc ở bối cảnh mới ≥ 45% (ngưỡng dừng < 30%) trên ≥ 30 người dùng thật; tỷ lệ phải sửa < 15% (ngưỡng dừng > 25%); chi phí thực tế Mức 1 ≤ 660 đ/việc (ngưỡng dừng > 950 đ/việc); biên dự phóng Mức 2 ≥ 60% | Đi tiếp bật tầng Tiếp theo (Bản tin 20:00 Mức 2) và đánh giá lại Việc #7 (đồng bộ lịch) nếu đạt; sửa thiết kế/giá nếu đạt 30–45%; dừng mở rộng, lùi về Mức 0 và đổi hướng sang ghim thủ công hoặc dừng dự án nếu chạm điều kiện dừng | Giám đốc sản phẩm và Trưởng nhóm sản phẩm |
+| Có mô hình mới, hoặc mô hình đang dùng bị báo ngừng | Chạy lại bộ đề chuẩn (≥ 200 ca ở Mức 1 hoặc ≥ 500 ca ở Mức 2) và tập giữ kín: độ chính xác ≥ 95% (Mức 1) hoặc ≥ 97% (Mức 2), 0 lỗi nghiêm trọng lọt ảnh nhạy cảm/biên lai, độ trễ < 1,5 giây và chi phí mô hình không vượt 144 đ/việc (+20%) | Chuyển sang mô hình mới (thử song song 10% lưu lượng trong 7 ngày) nếu đạt đủ ngưỡng; chọn mô hình dự phòng khác nếu không đạt; thông báo người dùng và theo dõi khiếu nại 2 tuần nếu hành vi thẻ thay đổi | Trưởng nhóm kỹ thuật và Trưởng nhóm sản phẩm |
+| Giá mô hình thay đổi | Tính lại Bảng C NV3: kiểm tra chi phí mô hình có vượt 200 đ/việc làm biên Mức 2 tụt dưới 60% hay không, hoặc giảm ≥ 30% (xuống ≤ 84 đ/việc) kéo biên Mức 1 lên ≥ 50% và biên Mức 2 lên 69% | Nếu giá tăng làm biên Mức 2 < 60%: tăng cường lọc ảnh nhiễu trên máy trước khi gọi VLM, chuyển model nhẹ hơn hoặc chỉnh gói giá; nếu giá giảm ≥ 30%: giữ nguyên ngưỡng chất lượng cổng và cân nhắc giảm giá gói Pro để mở rộng độ phủ | Quản lý sản phẩm và Trưởng nhóm kỹ thuật |
+| Đối thủ hoặc nền tảng lớn ra tính năng tương tự | Chấm thử tính năng miễn phí của iOS/Android/Google Photos trên chính bộ đề 200 ca tiếng Việt: nếu trích xuất đúng ≥ 90% hạn tương đối tiếng Việt kèm báo nhầm biên lai < 2%, hoặc tỷ lệ giữ chân tuần của nhóm thử giảm > 20% trong 4 tuần | Bỏ các việc bị nuốt (như Việc #7 đồng bộ lịch cơ bản), chuyển sang Mua SDK sẵn của hệ điều hành cho lớp trích xuất, dồn nguồn lực vào nhắc đúng bối cảnh chuyển trạng thái hoặc dừng mở rộng nếu mất lợi thế khác biệt | Giám đốc sản phẩm và Trưởng nhóm sản phẩm |
+| Quy định mới hoặc hạn tuân thủ | Rà soát văn bản hướng dẫn Luật Trí tuệ nhân tạo (Điều 9, Điều 11) và quy định bảo vệ dữ liệu cá nhân: tỷ lệ đáp ứng tiêu chí bắt buộc = 100%, 0 ca lưu ảnh chứa tin nhắn bên thứ ba không có đồng ý, thời gian hoàn tất trước ngày hiệu lực ≥ 30 ngày | Đưa hạng mục tuân thủ mới thành mốc cứng ưu tiên số 1 ở tầng Bây giờ; tạm lùi về Mức 0 hoặc tạm ngừng quét tự động nếu chưa đạt 100% yêu cầu trước hạn pháp lý 15 ngày | Phụ trách tuân thủ và Giám đốc sản phẩm |
 
 ## B · Khám nghiệm trước (ở nhà)
 
@@ -22,6 +22,6 @@ Giả định 12 tháng sau dự án đã thất bại. Mỗi người tự vi�
 
 | # | Lý do dự án có thể đã thất bại | Xử lý | Đã đưa vào đâu trong lộ trình |
 |---|---|---|---|
-| 1 | <!-- Điền --> | <!-- Điền --> | <!-- Điền: ví dụ "dòng 8, tầng Bây giờ" --> |
-| 2 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| 1 | Người dùng thực tế hiếm khi quên việc quan trọng từ ảnh chụp màn hình vì đã dựa vào kênh nhắc ngoài (nhóm chat Zalo, giấy nhớ như Insight 1 Day 17), nên khi lời nhắc hiện ra lúc chuyển bối cảnh họ gạt bỏ theo phản xạ và không trả tiền duy trì | Điều kiện dừng | 3-lo-trinh-ba-tang.md, dòng 8 (Điều kiện dừng) tầng Bây giờ: NẾU vào ngày 90 tỷ lệ mở xem và xử lý lời nhắc ở bối cảnh mới < 30% trên ≥ 30 người dùng thật THÌ dừng mở rộng, lùi về Mức 0 và đổi hướng hoặc dừng dự án |
+| 2 | AI trích xuất nhầm ảnh chứa mật khẩu/OTP/số tài khoản hoặc bật nối tiếp thẻ biên lai sai khiến người dùng bấm Duyệt nhầm theo quán tính (như ca P01 bấm nhầm biên lai 450.000 đ ở Day 19), làm mất lòng tin và tắt tính năng ngay tuần đầu | Việc tầng Bây giờ | 3-lo-trinh-ba-tang.md, dòng 1, dòng 5 và dòng 6 tầng Bây giờ: Việc #1 thẻ gợi ý một-ảnh tách ảnh cũ độ tự tin thấp, Việc #3 bộ lọc on-device chặn mật khẩu/OTP/STK và cài sẵn 5% ca lỗi bẫy với cổng 0 lỗi lọt ảnh nhạy cảm trên ≥ 500 ca |
+| 3 | Hệ điều hành (Apple Intelligence trên iOS hoặc Android/Google Photos) tích hợp miễn phí tính năng tự đọc ảnh chụp màn hình tiếng Việt và tự đặt nhắc/đồng bộ lịch ngay trên máy, làm sản phẩm bị nuốt trọn giá trị cốt lõi | Rủi ro theo dõi | 4-ra-soat.md, Bảng A dòng 6 ("Đối thủ hoặc nền tảng lớn ra tính năng tương tự": đo lại đối thủ trên bộ đề 200 ca tiếng Việt, nếu đạt ≥ 90% và giảm giữ chân > 20% thì bỏ việc bị nuốt/dừng mở rộng) và 3-lo-trinh-ba-tang.md, dòng 8 tầng Sau này |

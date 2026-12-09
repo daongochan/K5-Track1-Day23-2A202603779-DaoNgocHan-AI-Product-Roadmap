@@ -8,14 +8,14 @@ Mẫu câu: *Ta tin rằng [làm X] cho [ai] sẽ [đạt kết quả Y]. Ta bi�
 
 | # | Việc, cho ai | Kết quả muốn đạt | Giả thuyết: Ta tin rằng … sẽ … | Chỉ số, ngưỡng, ngày kiểm chứng |
 |---|---|---|---|---|
-| 1 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 5 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 6 | | | | |
-| 7 | | | | |
-| 8 | | | | |
+| 1 | Thẻ gợi ý việc một-ảnh (Option B cải tiến, có căn cứ độ tự tin và hoàn tác) cho học viên và người đi làm chụp màn hình việc có hạn | Giảm thao tác sửa thẻ và chặn tình trạng người dùng bấm Duyệt nhầm thẻ lỗi theo quán tính (như lỗi biên lai ở thử nghiệm Day 19) | Ta tin rằng chỉ hiển thị duy nhất thẻ gợi ý cho ảnh vừa chụp (đưa ảnh cũ độ tự tin thấp sang hàng chờ riêng, nêu ngắn căn cứ độ tự tin và đổi nhãn sang "Chưa thấy hạn chót") cho người trẻ hay chụp màn hình việc có hạn sẽ tăng tỷ lệ duyệt chính xác mà không làm gián đoạn lúc đang vội | Tỷ lệ thẻ gợi ý được duyệt giữ nguyên không cần sửa ≥ 75%, tỷ lệ người dùng phát hiện ca lỗi cài sẵn ≥ 90% và 0 lượt duyệt nhầm biên lai đã thanh toán trên ≥ 500 lượt ảnh trước ngày 60 |
+| 2 | Xây bộ đề chuẩn 200 ảnh chụp màn hình ẩn danh và quy chuẩn chấm đánh giá cho đội sản phẩm và kỹ sư AI | Có thước đo khách quan độ chính xác phân loại, trích xuất và phát hiện lỗi báo nhầm trước khi mở cổng lên Mức 1 | Ta tin rằng xây bộ đề chuẩn 200 ảnh chụp màn hình tổng hợp và ẩn danh phủ đủ 5 nhóm thực tế (giao việc có hạn tương đối, lịch hẹn, biên lai đã thanh toán, ảnh nhiễu giải trí/mua sắm, ảnh chứa mật khẩu/OTP/số tài khoản) cho đội sản phẩm và kỹ sư sẽ giúp đo chính xác lỗi trích xuất trước khi phát hành | Đủ ≥ 200 ca có đáp án chuẩn, tỷ lệ chấm khớp giữa 2 người gán nhãn ≥ 90% và hoàn tất báo cáo đo chuẩn lần đầu trước ngày 30 |
+| 3 | Lập kế hoạch tuân thủ, phân loại rủi ro Luật AI và bộ lọc on-device chặn ảnh nhạy cảm (mật khẩu, OTP, số tài khoản) cho người dùng thư viện ảnh | Ngăn trích xuất nhầm thông tin nhạy cảm, giảm lo ngại quyền riêng tư (như câu hỏi của P01 ở Day 19) và đáp ứng hạn cứng tuân thủ trước Mức 2 | Ta tin rằng chạy bộ lọc trên máy chặn trích xuất mật khẩu, mã OTP, số tài khoản kèm dòng cam kết ngay trên thẻ, gắn nhãn thông báo đang dùng AI từ Mức 0 và hoàn tất phân loại rủi ro theo Luật AI cho người dùng thư viện ảnh sẽ loại bỏ rò rỉ dữ liệu nhạy cảm và giúp người dùng yên tâm bật trợ lý | 0 ca trích xuất hoặc lưu nội dung từ ảnh nhạy cảm trên ≥ 100 ca kiểm thử (tỷ lệ lọt = 0%), 100% màn hình có thông báo tương tác AI và hoàn thành hồ sơ phân loại rủi ro trước ngày 45 |
+| 4 | Chạy thử thực tế 4 tuần để lập bộ bằng chứng hành vi chuyển bối cảnh và mô hình kinh tế đơn vị cho đội sản phẩm | Xác thực tần suất quên việc ngoài đời (mới có 1 ca P02 ở Day 17), đo tỷ lệ mở lời nhắc thực tế và xác định chi phí thật mỗi lượt xử lý | Ta tin rằng triển khai thử nghiệm 4 tuần có ghi nhật ký thao tác trên học viên và người đi làm bận rộn sẽ chứng minh được nhu cầu nhớ lại việc khi chuyển bối cảnh (từ nơi học/làm về nhà) và cung cấp số liệu chi phí thực tế để ra quyết định mở rộng hay dừng | Đủ dữ liệu từ ≥ 30 người dùng thật (≥ 500 ảnh chụp màn hình), tỷ lệ lời nhắc ở bối cảnh mới được mở xem và xử lý ≥ 45% và hoàn thành báo cáo bằng chứng kèm chi phí đơn vị trước ngày 90 |
+| 5 | Bản tin việc buổi tối tự động phân loại theo ngưỡng tự tin (Option C cải tiến, kèm vùng xem lại ảnh bị bỏ qua) cho người đi làm và học viên chụp nhiều ảnh mỗi ngày | Giảm phiền thao tác duyệt lúc đang vội và giảm tỷ lệ duyệt thủ công, đồng thời giữ tỷ lệ bỏ sót việc thấp | Ta tin rằng tự động đặt nhắc cho các ảnh độ tự tin cao rồi gom vào bản tin buổi tối 20:00 (kèm nhóm "Cần xác nhận", vùng mở xem ảnh đã bỏ qua và nút hoàn tác một chạm) cho người chụp nhiều ảnh mỗi ngày sẽ giải phóng thời gian lúc chụp mà vẫn không làm sót việc quan trọng | Tỷ lệ bỏ sót việc quan trọng < 2%, tỷ lệ mở xử lý bản tin buổi tối ≥ 55% và tỷ lệ phải hoàn tác lời nhắc sai < 5% trên ≥ 500 lượt tổng hợp trước ngày 150 |
+| 6 | Tích hợp mô-đun OCR và VLM sẵn có đọc chữ tiếng Việt, ngày giờ và nhận diện link bị cắt cho người dùng thư viện ảnh | Đọc chính xác nội dung chữ tiếng Việt và đánh dấu sớm đường dẫn bị cắt để làm đầu vào sạch cho bước phân loại và trích xuất việc | Ta tin rằng dùng mô-đun OCR và VLM thương mại hoặc tích hợp sẵn của hệ điều hành cho người dùng thư viện ảnh sẽ đạt độ chính xác đọc chữ tiếng Việt cao với chi phí và thời gian triển khai thấp hơn nhiều so với tự xây mô hình nhận diện | Độ chính xác nhận diện đúng ngày giờ và tên đầu việc tiếng Việt ≥ 95%, độ trễ xử lý < 1,5 giây/ảnh trên bộ đề 200 ca trước ngày 45 |
+| 7 | Đồng bộ đầu việc đã trích xuất sang lịch và ứng dụng nhắc việc sẵn có (Google Calendar, lịch máy) cho người dùng đã quen dùng kênh nhắc ngoài | Đưa lời nhắc về đúng kênh người dùng hay theo dõi (khớp Insight 1 Day 17: 3/3 người dùng kênh nhắc ngoài) để tăng tỷ lệ hoàn thành việc đúng hạn | Ta tin rằng cho phép đồng bộ một chạm hoặc tự động đẩy đầu việc đã duyệt từ ảnh chụp màn hình sang Google Calendar hoặc lịch hệ thống cho người dùng đã quen dùng ứng dụng lịch sẽ tăng tỷ lệ họ quay lại làm việc trước hạn mà không cần đổi thói quen | ≥ 35% người dùng hoạt động bật đồng bộ lịch và tỷ lệ hoàn thành đầu việc trước hạn tăng thêm ≥ 15% so với nhóm chỉ nhận thông báo trong thư viện ảnh trước ngày 180 |
+| 8 | Tự động tóm tắt bài báo, bài Threads hoặc tài liệu dài trong ảnh chụp màn hình giải trí cho người dùng chụp ảnh để đọc sau | Tăng tỷ lệ mở lại các ảnh chụp màn hình tham khảo hoặc giải trí không có hạn chót | Ta tin rằng tóm tắt thành 3 ý ngắn cho các bài viết dài trên mạng xã hội hoặc bài báo trong ảnh chụp màn hình cho người dùng hay chụp ảnh đọc sau sẽ giúp họ tiêu thụ nhanh hơn các nội dung lưu tham khảo | ≥ 40% ảnh bài đọc giải trí có bản tóm tắt được người dùng mở xem lại trong vòng 7 ngày kể từ lúc chụp trước ngày 180 |
 | 9 | | | | |
 | 10 | | | | |
 
@@ -25,15 +25,15 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | | | | |
-| 2 | | | | | | | | | | | |
-| 3 | | | | | | | | | | | |
-| 4 | | | | | | | | | | | |
-| 5 | | | | | | | | | | | |
-| 6 | | | | | | | | | | | |
-| 7 | | | | | | | | | | | |
-| 8 | | | | | | | | | | | |
+| 1 | 5 | 5 | 0,8 | 2 | 0,5 | 0,2 | 0,2 | 6,08 | 2 | Tự làm | Việc AI lõi có tác động cao (5), tự tin 0,8 nhờ dữ kiện thử nghiệm P01 chọn Option B ở Day 19 và rủi ro bị nuốt thấp (0,2) do gắn quy trình chống bấm nhầm biên lai Việt Nam; cần bộ đề từ Việc 2 để nâng sẵn sàng đánh giá (0,2) |
+| 2 | 5 | 5 | 0,8 | 2 | 0,7 | 0,3 | 0,1 | 7,13 | 1 | Tự làm | Đứng đầu do công sức vừa (2), sẵn sàng dữ liệu cao (0,7 vì tạo ảnh tổng hợp/ẩn danh), rủi ro bị nuốt rất thấp (0,1) và là việc chìm bắt buộc từ NV0 dòng 4 (Chưa có bộ đề) để mở cổng Mức 1 |
+| 3 | 5 | 4 | 0,8 | 2 | 0,7 | 0,3 | 0,1 | 5,70 | 3 | Tự làm | Hạn cứng tuân thủ Luật Trí tuệ nhân tạo (Điều 11 từ Mức 0, Điều 9 trước Mức 2), xử lý trực tiếp lo ngại lộ mật khẩu/OTP của P01 ở Day 19 và rủi ro bị nuốt rất thấp (0,1) |
+| 4 | 5 | 5 | 0,5 | 2 | 0,4 | 0,3 | 0,1 | 4,01 | 4 | Tự làm | Tự tin thấp (0,5) do tần suất quên khi chuyển bối cảnh mới có 1 ca P02 ở Day 17 và chưa có số kinh tế (NV0 dòng 1, 3), nhưng bắt buộc làm trong tầng Bây giờ để lấy bằng chứng ra quyết định mở rộng hay dừng ở ngày 90 |
+| 5 | 4 | 4 | 0,5 | 3 | 0,3 | 0,2 | 0,5 | 1,25 | 6 | Tự làm | Giúp giảm tỷ lệ duyệt thủ công để lên Mức 2 nhưng tự tin thấp (0,5), sẵn sàng dữ liệu/đánh giá thấp (0,3/0,2) và P01 từng lo bỏ sót việc nên xếp tầng Tiếp theo sau khi qua cổng Mức 1 |
+| 6 | 5 | 4 | 0,8 | 2 | 0,8 | 0,3 | 0,8 | 3,72 | 5 | Mua | Rủi ro bị nuốt cao (0,8) vì OCR/VLM đọc chữ Việt là năng lực chung đã có SDK/API sẵn (Google ML Kit, Apple Live Text, VLM thương mại) đo được chất lượng; chọn Mua/tích hợp sẵn trong tầng Bây giờ để phục vụ Việc 1 thay vì tự huấn luyện |
+| 7 | 3 | 3 | 0,5 | 3 | 0,3 | 0,2 | 0,5 | 0,70 | 7 | Chờ | Sẵn sàng dữ liệu/đánh giá thấp (0,3/0,2), rủi ro bị nuốt trung bình (0,5) do OS đã có gợi ý thêm lịch và cần chứng minh nhu cầu cốt lõi trước; xem lại ngày 90 sau khi có kết quả chạy thử tầng Bây giờ |
+| 8 | 3 | 2 | 0,5 | 3 | 0,4 | 0,1 | 0,9 | 0,34 | 8 | Không làm | Rủi ro bị nuốt rất cao (0,9) do Apple Intelligence, Circle to Search và Gemini đã tóm tắt miễn phí trên màn hình; tác động thấp (2) vì Day 17 cho thấy ảnh bài đọc giải trí bị quên không gây thiệt hại thực tế — ghi rõ để không đề xuất lại mỗi quý |
 | 9 | | | | | | | | | | | |
 | 10 | | | | | | | | | | | |
 
-- Vì sao việc hạng 1 đứng đầu: <!-- Điền: 1–2 câu, dẫn về hệ số nào -->
+- Vì sao việc hạng 1 đứng đầu: Việc 2 (xây bộ đề chuẩn 200 ảnh ẩn danh) đứng hạng 1 nhờ Độ phủ (5) và Tác động (5) tối đa, Công sức vừa phải (2), Sẵn sàng dữ liệu cao (0,7 vì dùng ảnh tổng hợp/ẩn danh) và Rủi ro bị nuốt rất thấp (0,1 vì là tài sản đánh giá riêng). Đồng thời đây là nút cổ chai bắt buộc để khắc phục Sẵn sàng đánh giá thấp (0,1–0,3 do NV0 chưa có bộ đề) trước khi mở cổng đánh giá cho Việc 1.
